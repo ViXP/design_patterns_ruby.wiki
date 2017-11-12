@@ -2,7 +2,7 @@
 **This repository section is still in development...**
 
 ## Behavioral patterns
-Those kind of patterns are responsible for organizing the algorithms and techniques of objects interactions and their communications (often based on *polymorphism* and *inheritance* principles):
+Those kind of patterns are responsible for organizing the algorithms and techniques of objects interactions and their communications (often based on *polymorphism* and *inheritance* concepts):
 + [Chain Of Responsibility](https://github.com/ViXP/design_patterns_ruby/wiki/Chain-Of-Responsibility)
 + Command
 + Interpreter
@@ -16,7 +16,7 @@ Those kind of patterns are responsible for organizing the algorithms and techniq
 + Visitor
 
 ## Creational patterns
-Those patterns are responsible for objects creation mechanisms (often based on *delegation* and *polymorphism* principles), which are suitable for every concrete situation:
+Those patterns are responsible for objects creation mechanisms (often based on *delegation* and *polymorphism* concepts), which are suitable for every concrete situation:
 + Abstract Factory
 + Builder
 + Factory Method
@@ -24,7 +24,7 @@ Those patterns are responsible for objects creation mechanisms (often based on *
 + Singleton
 
 ## Structural patterns
-Those patterns are responsible for organization the objects structures and relationships (often based on *composition*, *delegation*, *abstraction*, *polymorphism* and *encapsulations* principles):
+Those patterns are responsible for organization the objects structures and relationships (often based on *composition*, *delegation*, *abstraction*, *polymorphism* and *encapsulations* concepts):
 + Adapter
 + Bridge
 + Composite
