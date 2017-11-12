@@ -1,7 +1,7 @@
 **This repository section is still in development...**
 
 ## Behavioral patterns
-+ Chain Of Responsibility
++ [Chain Of Responsibility](https://github.com/ViXP/design_patterns_ruby/wiki/Chain-Of-Responsibility)
 + Command
 + Interpreter
 + Iterator
