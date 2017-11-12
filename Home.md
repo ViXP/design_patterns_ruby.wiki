@@ -1,1 +1,1 @@
-Welcome to the design_patterns_ruby wiki!
+**This repository section is still in development...**
