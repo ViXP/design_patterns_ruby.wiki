@@ -1,5 +1,7 @@
 # Design Patterns
 **This repository section is still in development...**
+***
+The software design patterns are the time-tested concepts of the laconic self-explanatory solutions to the common trivial problems in the architecture of programming products. Their correct application can help the software engineer to adhere to the *S.O.L.I.D.* principles and *GRASP* rules in order to get maintainable, extensible, modular and transparent system.
 
 ## Behavioral patterns
 Those kind of patterns are responsible for organizing the algorithms and techniques of objects interactions and their communications (often based on *polymorphism* and *inheritance* concepts):
