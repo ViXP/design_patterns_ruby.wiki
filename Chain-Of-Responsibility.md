@@ -6,6 +6,7 @@ If the operation may vary from time to time, it may be considered as the strateg
 - If client will send the data, which must be processed by this receiver specifically - it will do it's job and return the results. 
 - If the concrete receiver is responsible only for the part of the job - it will process the data and send the results to its next receiver object (which will be specified by client ahead). 
 - If this receiver is not responsible for operation at all - it will just pass the received data to the next receiver directly.
+
 The client can set the sequence of operations by just declaring the next receiver for each receiver (making the chain of them). Then he will only have to pass the data to the first receiver in a chain and it will process it or delegate the process to the next receiver in chain.
 As a result the sender will get the one-method interface for operations, and every receiver must implement only the mutator of its next receiver and the method which will be doing the operation.
 
