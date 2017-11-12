@@ -6,7 +6,7 @@
 ## Behavioral patterns
 Those kind of patterns are responsible for organizing the algorithms and techniques of objects interactions and their communications (often based on *polymorphism* and *inheritance* concepts):
 + [Chain Of Responsibility](https://github.com/ViXP/design_patterns_ruby/wiki/Chain-Of-Responsibility)
-+ Command
++ [Command](https://github.com/ViXP/design_patterns_ruby/wiki/Command)
 + Interpreter
 + Iterator
 + Mediator
