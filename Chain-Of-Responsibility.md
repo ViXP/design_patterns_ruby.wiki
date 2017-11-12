@@ -18,6 +18,8 @@ As a result the sender will get the one-method interface for operations, and eve
 `polymorphism` `delegation` `encapsulation`
 
 ### My example
+[**The source code**](https://github.com/ViXP/design_patterns_ruby/tree/master/chain_of_responsibility)
+
 The editorial office of a local magazine has a lot of departments. Each department prepared its own article so the chief editor must decide in which order to assemble them and to declare the sequence of delivery of finished materials.
 
 ### Objects, classes, and interfaces
