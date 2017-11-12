@@ -11,7 +11,7 @@ The client can set the sequence of operations by just declaring the next receive
 As a result the sender will get the one-method interface for operations, and every receiver must implement only the mutator of its next receiver and the method which will be doing the operation.
 
 ### Generalization
-+ *Sender* - the delegator object which defines the next receiver for every receiver and creates the request to the first receiver, by running its handle operation method, or client itself.
++ *Sender* - the delegator object (or client itself) which defines the next receiver for every receiver and creates the request to the first receiver, by running its handle operation method.
 + *Receiver* - the class of objects which are encapsulating the operations logic, have the next receiver mutators and are implementing the operation method, which executes the operation and/or delegates the request to the next receiver object.
 
 ### Concepts of Object Oriented Programming applied
