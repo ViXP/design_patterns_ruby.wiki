@@ -30,7 +30,7 @@ Simple pseudographical editor which can execute commands specified by user input
 
 ### Objects, classes, and interfaces
 **Drawer** - the abstract *Receiver*, implements the common methods of all concrete receivers.
-**TopLeftCornerDrawer, TopRightCornerDrawer, BottomLeftCornerDrawer, BottomRightCornerDrawer, SpotFillDrawer,HorizontalLineDrawer, VerticalLineDrawer, SolidFillDrawer - the concrete *Receivers*, extends the Drawer class, are responsible for drawing the concrete symbols.
+**TopLeftCornerDrawer, TopRightCornerDrawer, BottomLeftCornerDrawer, BottomRightCornerDrawer, SpotFillDrawer,HorizontalLineDrawer, VerticalLineDrawer, SolidFillDrawer** - the concrete *Receivers*, extends the Drawer class, are responsible for drawing the concrete symbols.
 **DrawerCommand** - the abstract *Command*, defines the common interface for concrete commands, and implements the common constructor.
 **SymbolDrawerCommand, SpaceDrawerCommand, BreakLineDrawerCommand** - the concrete *Commands*, responsible for executing the different kind of symbols drawing of different receivers.
 **CommandInvoker** - the concrete *Invoker*, is responsible for undoing, redoing and history saving operations.
