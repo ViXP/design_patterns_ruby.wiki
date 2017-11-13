@@ -15,9 +15,10 @@ In the end, for executing the operation, client must use the execution method of
 The backside of this pattern is that client must know all the classes of commands and receivers, but this problem may be solved with an other design pattern (ex. Factory Method, Facade, Mediator etc.) 
 
 ### Generalization
-+ *Command* - 
-+ *Receiver* - 
-+ *Invoker* -
++ *Receiver* - the large object (or family of objects), which encapsulates the logic of operations and the logic of the operations cancelling.  
++ *Command* - the family of objects, every one of which executes the one concrete operation of gotten receiver, and one concrete cancelling operation of gotten receiver 
++ *Invoker* - the single entry point object, which saves the history of executed commands, implements the interface of running the execution method of gotten command and running the cancelling method of command from history.
++ *Client* - uses the invoker's interface to execute the command (passes the concrete command and concrete receiver to invloker) and to cancel the command.
 
 ### Concepts of Object Oriented Programming applied
 `polymorphism` `delegation` `encapsulation` `abstraction` `inheritance`
@@ -28,8 +29,11 @@ The backside of this pattern is that client must know all the classes of command
 Simple pseudographical editor which can execute commands specified by user input, undo them and redo them.
 
 ### Objects, classes, and interfaces
-**Department** - the abstract singleton class which implements the methods of *Receiver*.
-**SportsDepartment, NewsDepartment, CultureDepartment, InvestigationsDepartment, PrintDepartment** - the concrete singleton implementations of Department.
-**EditorialOrder** - the object, which encapsulates the request data.
+**Drawer** - the abstract *Receiver*, implements the common methods of all concrete receivers.
+**TopLeftCornerDrawer, TopRightCornerDrawer, BottomLeftCornerDrawer, BottomRightCornerDrawer, SpotFillDrawer,HorizontalLineDrawer, VerticalLineDrawer, SolidFillDrawer - the concrete *Receivers*, extends the Drawer class, are responsible for drawing the concrete symbols.
+**DrawerCommand** - the abstract *Command*, defines the common interface for concrete commands, and implements the common constructor
+**SymbolDrawerCommand, SpaceDrawerCommand, BreakLineDrawerCommand** - the concrete *Commands*, responsible for executing the different kind of symbols drawing of different receivers.
+**CommandInvoker** - the concrete *Invoker*, is responsible for undoing, redoing and history saving operations.
 
 ### The details of implementation
+For this implementation I've also introduced the Stream singleton object which has nothing to do with pattern, but is used for proper work of CLI. Here I decided not to instantiate the receivers and to use it in a singleton way, as well, as the invoker object. This example is interactive, so you can try it yourself.
