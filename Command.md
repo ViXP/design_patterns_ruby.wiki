@@ -16,7 +16,7 @@ The backside of this pattern is that client must know all the classes of command
 
 ### Generalization
 + *Receiver* - the large object (or family of objects), which encapsulates the logic of operations and the logic of the operations cancelling.  
-+ *Command* - the family of objects, every one of which executes the one concrete operation of gotten receiver, and one concrete cancelling operation of gotten receiver 
++ *Command* - the family of objects, every one of which executes the one concrete operation of gotten receiver, and one concrete cancelling operation of gotten receiver.
 + *Invoker* - the single entry point object, which saves the history of executed commands, implements the interface of running the execution method of gotten command and running the cancelling method of command from history.
 + *Client* - uses the invoker's interface to execute the command (passes the concrete command and concrete receiver to invloker) and to cancel the command.
 
@@ -31,7 +31,7 @@ Simple pseudographical editor which can execute commands specified by user input
 ### Objects, classes, and interfaces
 **Drawer** - the abstract *Receiver*, implements the common methods of all concrete receivers.
 **TopLeftCornerDrawer, TopRightCornerDrawer, BottomLeftCornerDrawer, BottomRightCornerDrawer, SpotFillDrawer,HorizontalLineDrawer, VerticalLineDrawer, SolidFillDrawer - the concrete *Receivers*, extends the Drawer class, are responsible for drawing the concrete symbols.
-**DrawerCommand** - the abstract *Command*, defines the common interface for concrete commands, and implements the common constructor
+**DrawerCommand** - the abstract *Command*, defines the common interface for concrete commands, and implements the common constructor.
 **SymbolDrawerCommand, SpaceDrawerCommand, BreakLineDrawerCommand** - the concrete *Commands*, responsible for executing the different kind of symbols drawing of different receivers.
 **CommandInvoker** - the concrete *Invoker*, is responsible for undoing, redoing and history saving operations.
 
